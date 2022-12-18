@@ -6,3 +6,5 @@
 
 ### Theming (styles) and suppress (some) dialogs and optionally show notifications (auto hiding).
 ![Bild2](https://user-images.githubusercontent.com/44179742/208263884-3cf80fbb-b0d7-4129-b438-99b6b62f9362.png)
+
+![Bild4](https://user-images.githubusercontent.com/44179742/208289877-1bc12bfb-62bf-49be-a7dd-69407d5a83c0.png)
